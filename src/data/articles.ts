@@ -39,7 +39,7 @@ export const articles: Article[] = [
       "One platform counts module actions, the other counts successful steps. That single difference moves a 10,000-run workflow from $16 a month to $129.",
     publishedAt: "2026-12-02",
     updatedAt: "2026-12-09",
-    readMinutes: 12,
+    readMinutes: 8,
     tools: ["Make", "Zapier"],
     target: "make",
     featured: true,
@@ -68,7 +68,7 @@ export const articles: Article[] = [
       "A 30-minute Starter plan sounds generous until you price dubbing by the minute. Here is the credit math behind each tier, and the plan that fits each workload.",
     publishedAt: "2026-12-03",
     updatedAt: "2026-12-09",
-    readMinutes: 11,
+    readMinutes: 7,
     tools: ["ElevenLabs"],
     target: "elevenlabs",
     toc: [
@@ -95,7 +95,7 @@ export const articles: Article[] = [
       "MeetGeek gives away 3 hours of transcription with summaries. Fireflies gives away unlimited transcription but only 400 stored minutes. The better free plan depends on how you meet.",
     publishedAt: "2026-12-04",
     updatedAt: "2026-12-09",
-    readMinutes: 11,
+    readMinutes: 7,
     tools: ["MeetGeek", "Fireflies.ai"],
     target: "meetgeek",
     toc: [
@@ -123,7 +123,7 @@ export const articles: Article[] = [
       "The free plan is genuinely usable for one person. The upgrade decision is really about scheduling range, calendar syncs, and whether your team needs shared policies.",
     publishedAt: "2026-12-05",
     updatedAt: "2026-12-09",
-    readMinutes: 10,
+    readMinutes: 6,
     tools: ["Reclaim.ai"],
     target: "reclaim",
     toc: [
@@ -150,7 +150,7 @@ export const articles: Article[] = [
       "Time Doctor now sells one plan at $12 per user. The interesting question is no longer which tier — it is what you pair it with, and how you tell your team about it.",
     publishedAt: "2026-12-08",
     updatedAt: "2026-12-09",
-    readMinutes: 10,
+    readMinutes: 7,
     tools: ["Time Doctor", "MeetGeek", "Reclaim.ai"],
     target: "timedoctor",
     toc: [
