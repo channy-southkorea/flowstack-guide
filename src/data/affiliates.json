@@ -1,0 +1,36 @@
+{
+  "_note": "Single source of truth for every outbound tool link. Replace the `url` value with your affiliate/partner link when a program is approved (Make partner program, ElevenLabs affiliate, MeetGeek affiliate, Reclaim partner, Time Doctor affiliate). Nothing else on the site needs editing: CTAs point at /go/<key> and are redirected here.",
+  "_updated": "2026-12-09",
+  "programs": {
+    "make": {
+      "name": "Make",
+      "url": "https://www.make.com",
+      "status": "direct",
+      "cta": "Try Make free"
+    },
+    "elevenlabs": {
+      "name": "ElevenLabs",
+      "url": "https://elevenlabs.io",
+      "status": "direct",
+      "cta": "Try ElevenLabs free"
+    },
+    "meetgeek": {
+      "name": "MeetGeek",
+      "url": "https://meetgeek.ai",
+      "status": "direct",
+      "cta": "Start free with MeetGeek"
+    },
+    "reclaim": {
+      "name": "Reclaim.ai",
+      "url": "https://reclaim.ai",
+      "status": "direct",
+      "cta": "Try Reclaim free"
+    },
+    "timedoctor": {
+      "name": "Time Doctor",
+      "url": "https://www.timedoctor.com",
+      "status": "direct",
+      "cta": "Start a 14-day trial"
+    }
+  }
+}
