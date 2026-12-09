@@ -40,6 +40,9 @@ export const metadata: Metadata = {
   creator: SITE.name,
   publisher: SITE.name,
   alternates: { canonical: "/" },
+  verification: {
+    google: "P8eqO7lFwM45gvdw1jTMD5AlyAmUCtRL1ru8CXEZIbk",
+  },
   openGraph: {
     type: "website",
     siteName: SITE.name,
