@@ -4,8 +4,8 @@
   "programs": {
     "make": {
       "name": "Make",
-      "url": "https://www.make.com",
-      "status": "direct",
+      "url": "https://www.make.com/en/register?pc=channymake",
+      "status": "affiliate",
       "cta": "Try Make free"
     },
     "elevenlabs": {
