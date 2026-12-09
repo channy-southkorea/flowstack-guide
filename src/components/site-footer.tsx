@@ -25,7 +25,7 @@ export function SiteFooter() {
             <ul>
               {latest.map((a) => (
                 <li key={a.slug}>
-                  <Link href={`/guides/${a.slug}`}>{a.tools.join(" vs ")}</Link>
+                  <Link href={`/guides/${a.slug}`}>{a.navTitle}</Link>
                 </li>
               ))}
             </ul>

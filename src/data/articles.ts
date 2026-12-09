@@ -7,6 +7,7 @@ export type Article = {
   headline: string;
   description: string;
   excerpt: string;
+  navTitle: string;
   publishedAt: string;
   updatedAt: string;
   readMinutes: number;
@@ -28,6 +29,7 @@ export const SITE = {
 export const articles: Article[] = [
   {
     slug: "make-vs-zapier",
+    navTitle: "Make vs Zapier",
     category: "Automation",
     title: "Make vs Zapier (2026): Pricing, Credits and AI Workflows Compared",
     headline: "Make vs Zapier in 2026: which automation platform actually costs less?",
@@ -56,6 +58,7 @@ export const articles: Article[] = [
   },
   {
     slug: "elevenlabs-review-pricing",
+    navTitle: "ElevenLabs pricing",
     category: "AI audio",
     title: "ElevenLabs Review 2026: Plans, Credits and the Real Cost per Minute",
     headline: "ElevenLabs review (2026): what each plan really buys you",
@@ -82,6 +85,7 @@ export const articles: Article[] = [
   },
   {
     slug: "meetgeek-vs-fireflies",
+    navTitle: "MeetGeek vs Fireflies",
     category: "Meetings",
     title: "MeetGeek vs Fireflies.ai (2026): AI Meeting Notes Compared",
     headline: "MeetGeek vs Fireflies.ai: which AI notetaker fits a remote team?",
@@ -109,6 +113,7 @@ export const articles: Article[] = [
   },
   {
     slug: "reclaim-ai-review",
+    navTitle: "Reclaim.ai review",
     category: "Calendar",
     title: "Reclaim.ai Review 2026: Free Plan, Pricing and Who It Fits",
     headline: "Reclaim.ai review (2026): an AI calendar that defends your focus time",
@@ -135,6 +140,7 @@ export const articles: Article[] = [
   },
   {
     slug: "remote-team-time-tracking",
+    navTitle: "Time tracking stack",
     category: "Remote work",
     title: "Time Tracking for Remote Teams (2026): Time Doctor and the Stack Around It",
     headline: "Remote team time tracking in 2026: Time Doctor, and what to put around it",

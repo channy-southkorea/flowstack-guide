@@ -137,7 +137,7 @@ export function CtaBox({
   return (
     <div className="cta-box">
       <div className="cta-copy">
-        <h4>{heading}</h4>
+        <h3>{heading}</h3>
         <p>{copy}</p>
       </div>
       <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>

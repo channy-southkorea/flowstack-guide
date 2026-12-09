@@ -17,7 +17,8 @@ export const metadata: Metadata = {
 
 export default function GuidesIndex() {
   const all = sortedArticles();
-  const [feature, ...rest] = all;
+  const feature = all.find((a) => a.featured) ?? all[0];
+  const rest = all.filter((a) => a.slug !== feature.slug);
 
   return (
     <>
@@ -49,7 +50,7 @@ export default function GuidesIndex() {
               feature
               href={`/guides/${feature.slug}`}
               category={feature.category}
-              date={formatDate(feature.updatedAt)}
+              date={formatDate(feature.publishedAt)}
               title={feature.headline}
               excerpt={feature.excerpt}
               foot={`${feature.readMinutes} min read · updated ${formatDate(feature.updatedAt)}`}
@@ -60,7 +61,7 @@ export default function GuidesIndex() {
                 key={a.slug}
                 href={`/guides/${a.slug}`}
                 category={a.category}
-                date={formatDate(a.updatedAt)}
+                date={formatDate(a.publishedAt)}
                 title={a.headline}
                 excerpt={a.excerpt}
                 foot={`${a.readMinutes} min read`}

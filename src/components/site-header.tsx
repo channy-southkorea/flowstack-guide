@@ -14,8 +14,8 @@ export function SiteHeader() {
         </Link>
         <nav className="site-nav" aria-label="Primary">
           <Link href="/guides">Guides</Link>
-          <Link href="/about">How we work</Link>
-          <Link href="/disclosure">Disclosure</Link>
+          <Link href="/about" className="hide-sm">How we work</Link>
+          <Link href="/disclosure" className="hide-sm">Disclosure</Link>
           <Link href="/guides/make-vs-zapier" className="btn btn-ghost nav-cta">
             Start here
           </Link>
