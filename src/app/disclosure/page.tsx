@@ -5,9 +5,9 @@ import { SITE } from "@/data/articles";
 export const metadata: Metadata = {
   title: "Affiliate disclosure",
   description:
-    "How StackVerdict earns money: which links are affiliate links, what they cost you (nothing), and how we keep commissions out of our recommendations.",
+    "How FlowStack Guide earns money: which links are affiliate links, what they cost you (nothing), and how we keep commissions out of our recommendations.",
   alternates: { canonical: "/disclosure" },
-  openGraph: { url: `${SITE.url}/disclosure`, title: "Affiliate disclosure — StackVerdict" },
+  openGraph: { url: `${SITE.url}/disclosure`, title: "Affiliate disclosure — FlowStack Guide" },
 };
 
 export default function DisclosurePage() {

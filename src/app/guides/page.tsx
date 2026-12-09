@@ -5,11 +5,11 @@ import { ArticleCard, Disclosure, formatDate } from "@/components/ui";
 export const metadata: Metadata = {
   title: "All guides — B2B SaaS comparisons and pricing breakdowns",
   description:
-    "Every StackVerdict guide: automation platforms, AI voice, AI meeting notes, smart calendars and remote team time tracking — compared plan by plan with checked pricing.",
+    "Every guide: automation platforms, AI voice, AI meeting notes, smart calendars and remote team time tracking — compared plan by plan with checked pricing.",
   alternates: { canonical: "/guides" },
   openGraph: {
     url: `${SITE.url}/guides`,
-    title: "All guides — StackVerdict",
+    title: "All guides — FlowStack Guide",
     description:
       "Automation, AI voice, AI meeting notes, calendars and time tracking, compared plan by plan.",
   },

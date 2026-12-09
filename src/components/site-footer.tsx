@@ -10,7 +10,7 @@ export function SiteFooter() {
           <div className="footer-brand">
             <Link href="/" className="brand">
               <span className="brand-mark" aria-hidden="true">
-                SV
+                FS
               </span>
               <span>{SITE.name}</span>
             </Link>

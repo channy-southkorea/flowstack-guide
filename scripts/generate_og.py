@@ -53,8 +53,8 @@ def card(filename: str, kicker: str, title: str, footer: str) -> None:
 
     # accent glow block
     d.rectangle([0, 0, 8, H], fill=ACCENT)
-    d.rounded_rectangle([70, 70, 250, 116], radius=23, outline=(45, 62, 66), width=2)
-    d.text((92, 84), "STACKVERDICT", font=font("DejaVuSansMono-Bold.ttf", 17), fill=ACCENT)
+    d.rounded_rectangle([70, 70, 310, 116], radius=23, outline=(45, 62, 66), width=2)
+    d.text((92, 84), "FLOWSTACK GUIDE", font=font("DejaVuSansMono-Bold.ttf", 17), fill=ACCENT)
 
     d.text((70, 168), kicker.upper(), font=font("DejaVuSansMono.ttf", 19), fill=MUTED)
 

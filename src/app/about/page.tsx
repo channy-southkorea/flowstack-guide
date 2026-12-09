@@ -5,9 +5,9 @@ import { SITE } from "@/data/articles";
 export const metadata: Metadata = {
   title: "How we evaluate tools — editorial standards",
   description:
-    "StackVerdict’s research method: which sources we use, how we price a workload, what we refuse to publish, and how affiliate links are separated from recommendations.",
+    "FlowStack Guide’s research method: which sources we use, how we price a workload, what we refuse to publish, and how affiliate links are separated from recommendations.",
   alternates: { canonical: "/about" },
-  openGraph: { url: `${SITE.url}/about`, title: "How we evaluate tools — StackVerdict" },
+  openGraph: { url: `${SITE.url}/about`, title: "How we evaluate tools — FlowStack Guide" },
 };
 
 export default function AboutPage() {

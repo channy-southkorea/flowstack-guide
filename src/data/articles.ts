@@ -17,11 +17,11 @@ export type Article = {
 };
 
 export const SITE = {
-  name: "StackVerdict",
+  name: "FlowStack Guide",
   tagline: "Independent B2B SaaS comparisons",
   description:
     "Plan-by-plan comparisons of the B2B and AI tools teams actually buy. Every price is read from the vendor's own pricing page, and every page says when we checked.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://stackverdict.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://flowstackguide.vercel.app",
   pricingChecked: "December 9, 2026",
 };
 

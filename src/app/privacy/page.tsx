@@ -5,9 +5,9 @@ import { SITE } from "@/data/articles";
 export const metadata: Metadata = {
   title: "Privacy",
   description:
-    "What StackVerdict collects: no analytics scripts, no advertising trackers, no accounts. Here is what the server and affiliate redirects see.",
+    "What FlowStack Guide collects: no analytics scripts, no advertising trackers, no accounts. Here is what the server and affiliate redirects see.",
   alternates: { canonical: "/privacy" },
-  openGraph: { url: `${SITE.url}/privacy`, title: "Privacy — StackVerdict" },
+  openGraph: { url: `${SITE.url}/privacy`, title: "Privacy — FlowStack Guide" },
 };
 
 export default function PrivacyPage() {

@@ -7,7 +7,7 @@ export function SiteHeader() {
       <div className="container header-inner">
         <Link href="/" className="brand" aria-label={`${SITE.name} home`}>
           <span className="brand-mark" aria-hidden="true">
-            SV
+            FS
           </span>
           <span>{SITE.name}</span>
           <span className="brand-sub">B2B SaaS, priced straight</span>
