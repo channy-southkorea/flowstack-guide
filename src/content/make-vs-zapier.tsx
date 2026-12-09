@@ -88,10 +88,10 @@ export function MakeVsZapier() {
 
       <p>
         Two things trip people up in that table. First, the three paid tiers all start at 10,000
-        credits — the extra money buys features, not volume. Core unlocks unlimited scenarios and a
-        one-minute interval; Pro adds priority execution, custom variables and full-text log search;
-        Teams adds multi-user access, roles and shared templates. Second, Make prices differently by
-        region, so the numbers you see on your own screen may be a few dollars higher.
+        credits — the extra money buys features and scale rather than volume, so a team that needs
+        more credits moves up the credit ladder inside its own tier instead of jumping to the next
+        plan. Second, Make prices differently by region, so the numbers you see on your own screen
+        may be a few dollars higher than the ones above.
       </p>
 
       <h3>Zapier plans</h3>
@@ -106,7 +106,7 @@ export function MakeVsZapier() {
           ["Team", "$169 / $253.50", "10,000", "—"],
           ["Enterprise", "Custom", "Custom", "Unlimited users, SCIM, app controls"],
         ]}
-        caption="Source: zapier.com/pricing, read December 9, 2026. Zapier publishes 18 task tiers up to 2,000,000 tasks a month; the rows above are the tiers most teams land on."
+        caption="Source: zapier.com/pricing, read December 9, 2026. Zapier sells task tiers from 750 up to 2,000,000 tasks a month; the rows above are the tiers most teams land on."
       />
 
       <Callout title="Both free plans are real, but they answer different questions">
@@ -250,10 +250,11 @@ export function MakeVsZapier() {
 
       <h2 id="teams">Teams, governance and scaling</h2>
       <p>
-        Make’s Teams plan adds multi-user access, roles, shared templates and an operations view;
-        Enterprise layers on SSO, audit logs, RBAC and custom app support. Zapier’s Team plan covers
-        25 users with shared Zaps, folders and app connections plus SAML SSO; Enterprise removes the
-        user cap and adds SCIM provisioning, advanced admin permissions, app controls and
+        Make’s Teams plan is the multi-user tier: seats for a whole team, role-based access and shared
+        work, while Enterprise adds organization-level governance. Make lists GDPR, SOC 2 Type II and
+        SOC 3 compliance, with SSO, role-based access and audit logs on its site. Zapier’s Team plan
+        covers 25 users with shared Zaps, folders and app connections plus SAML SSO; Enterprise
+        removes the user cap and adds SCIM provisioning, advanced admin permissions, app controls and
         observability. Both companies now sell to IT as much as to ops, and both will ask you to talk
         to sales above a certain volume.
       </p>
