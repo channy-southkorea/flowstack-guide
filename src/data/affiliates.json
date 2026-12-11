@@ -1,6 +1,6 @@
 {
   "_note": "Single source of truth for every outbound tool link. Replace the `url` value with your affiliate/partner link when a program is approved (Make partner program, ElevenLabs affiliate, MeetGeek affiliate, Reclaim partner, Time Doctor affiliate). Nothing else on the site needs editing: CTAs point at /go/<key> and are redirected here.",
-  "_updated": "2026-12-09",
+  "_updated": "2026-12-11",
   "programs": {
     "make": {
       "name": "Make",
@@ -16,8 +16,8 @@
     },
     "meetgeek": {
       "name": "MeetGeek",
-      "url": "https://meetgeek.ai",
-      "status": "direct",
+      "url": "https://meetgeek.cello.so/UNdqbkk3P68",
+      "status": "referral",
       "cta": "Start free with MeetGeek"
     },
     "reclaim": {
